@@ -1,0 +1,50 @@
+{
+  "blessings": [
+    {
+      "id": "seed-1",
+      "authorName": "প্ৰণৱ আৰু মীৰা ৰয়",
+      "relation": "family",
+      "city": "গোৱালপাৰা",
+      "message": "কংকন আৰু শিখাৰ নতুন যুগ্ম জীৱন সুখ, শান্তি আৰু মৰমেৰে ভৰি পৰক। তোমালোক দুয়োৰে বাবে অশেষ আশীৰ্বাদ।",
+      "createdAt": "2026-11-18T10:30:00.000Z"
+    },
+    {
+      "id": "seed-2",
+      "authorName": "Ananya & Debashish Baruah",
+      "relation": "friends",
+      "city": "Guwahati",
+      "message": "Wishing Kangkan and Sikha a lifetime of warmth, laughter, and togetherness as precious as golden Muga silk. Cannot wait to celebrate in Matia!",
+      "createdAt": "2026-11-24T14:15:00.000Z"
+    },
+    {
+      "id": "seed-3",
+      "authorName": "ৰূপম কলিতা",
+      "relation": "friends",
+      "city": "বঙাইগাঁও",
+      "message": "শুভ বিবাহৰ হিয়াভৰা ওলগ আৰু শুভেচ্ছা জনালোঁ। ১১ আৰু ১৩ ডিচেম্বৰৰ মধুৰ সন্ধিয়ালৈ বাট চাই আছোঁ।",
+      "createdAt": "2026-11-29T09:00:00.000Z"
+    }
+  ],
+  "rsvps": [
+    {
+      "id": "rsvp-seed-1",
+      "guestName": "Pranab Roy Family",
+      "attendance": "attending",
+      "events": "both",
+      "guestCount": 4,
+      "phone": "",
+      "note": "",
+      "createdAt": "2026-11-18T10:35:00.000Z"
+    },
+    {
+      "id": "rsvp-seed-2",
+      "guestName": "Ananya Baruah",
+      "attendance": "attending",
+      "events": "reception",
+      "guestCount": 2,
+      "phone": "",
+      "note": "",
+      "createdAt": "2026-11-24T14:20:00.000Z"
+    }
+  ]
+}

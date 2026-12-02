@@ -1,0 +1,6 @@
+{
+  "name": "Kangkan & Sikha — Assamese Wedding Invitation",
+  "description": "Bilingual Assamese and English heritage wedding website for Kangkan Roy and Sikha, celebrating their Wedding on 11 December 2026 and Reception on 13 December 2026 in Matia, Goalpara, Assam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
