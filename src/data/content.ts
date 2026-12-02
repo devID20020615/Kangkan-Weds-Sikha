@@ -276,9 +276,11 @@ export const CONTENT = {
     footer: {
       warmRegards: 'শুভেচ্ছাসহ',
       hostName: 'কংকন ৰয়',
-      familyLine: 'ৰয় পৰিয়াল · মাটিয়া, গোৱালপাৰা, অসম',
+      familyLine: 'মাটিয়া, গোৱালপাৰা, অসম',
       metaLine: 'কংকন আৰু শিখা · ১১ আৰু ১৩ ডিচেম্বৰ, ২০২৬',
       replayCurtain: 'আমন্ত্ৰণ পত্ৰ পুনৰ চাওক',
+      creditLabel: 'Designed & Developed by:',
+      creditName: 'Devid Saud',
     },
   },
   en: {
@@ -507,9 +509,11 @@ export const CONTENT = {
     footer: {
       warmRegards: 'With warm regards',
       hostName: 'Kangkan Roy',
-      familyLine: 'The Roy Family · Matia, Goalpara, Assam',
+      familyLine: 'Matia, Goalpara, Assam',
       metaLine: 'Kangkan & Sikha · 11 & 13 December 2026',
       replayCurtain: 'Replay Invitation Reveal',
+      creditLabel: 'Designed & Developed by:',
+      creditName: 'Devid Saud',
     },
   },
 } as const;

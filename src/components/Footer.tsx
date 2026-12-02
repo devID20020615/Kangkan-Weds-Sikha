@@ -40,6 +40,11 @@ export function Footer({ lang, onReplayCurtain }: FooterProps) {
             {t.footer.replayCurtain}
           </button>
         </div>
+
+        <p className="mt-8 pt-6 w-full max-w-md border-t border-[#AD7C28]/20 text-xs text-[#634B42] font-sans-ui">
+          {t.footer.creditLabel}{' '}
+          <span className="font-medium text-[#241410]">{t.footer.creditName}</span>
+        </p>
       </div>
     </footer>
   );
